@@ -3,13 +3,14 @@ pipeline {
 
     stages {
 
-        stage('Hello') {
+        stage('Build Docker Image') {
 
             steps {
-                echo 'Hello from GitHub Jenkinsfile!'
+                sh 'docker build -t mywebsite:v2 .'
             }
 
         }
 
     }
+
 }
